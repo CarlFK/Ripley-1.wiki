@@ -1,7 +1,11 @@
 
 http://pages.mtu.edu/~suits/notefreqs.html
 
+16-Bit I/O Expander with Serial Interface (SPI)
 https://www.microchip.com/wwwproducts/en/MCP23S17
+
+8ch Darlington Sink Driver 
+https://www.mouser.com/datasheet/2/408/ULN2803APG_datasheet_en_20121126-1224148.pdf
 
 https://github.com/doceme/py-spidev
 
