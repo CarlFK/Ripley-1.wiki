@@ -7,6 +7,8 @@ http://pages.mtu.edu/~suits/notefreqs.html
 8ch Darlington Sink Driver 
  * https://www.mouser.com/datasheet/2/408/ULN2803APG_datasheet_en_20121126-1224148.pdf
 
+http://wiringpi.com/extensions/spi-mcp23s08-mcp23s17/
+
 https://pypi.org/project/RPiMCP23S17
 
 http://www.100randomtasks.com/simple-spi-on-raspberry-pi
