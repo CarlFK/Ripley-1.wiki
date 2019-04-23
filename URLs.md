@@ -1,6 +1,9 @@
 
 http://pages.mtu.edu/~suits/notefreqs.html
 
+https://pjb.com.au/midi/MIDI.html
+
+
 16-Bit I/O Expander with Serial Interface (SPI)
  * https://www.microchip.com/wwwproducts/en/MCP23S17
 
